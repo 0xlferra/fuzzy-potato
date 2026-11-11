@@ -65,6 +65,7 @@ app-misc/logiops::fuzzy-potato **
 | gui-apps | quickshell |
 | hypr-dotfiles | illogical-impulse |
 | kde-misc | wallpaper-engine-kde-plugin |
+| media-gfx | blender |
 | media-sound | easyeffects |
 | net-misc | sunshine |
 | sys-auth | fprintd-clients, open-fprintd, python-validity |
